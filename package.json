@@ -1,0 +1,39 @@
+{
+  "name": "amazon-photo-downloader",
+  "productName": "Amazon Photo Downloader",
+  "version": "0.1.0",
+  "description": "Windows app that downloads an Amazon Photos library to a local drive",
+  "author": "Amazon Photo Downloader",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win"
+  },
+  "build": {
+    "appId": "local.amazon-photo-downloader",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "AmazonPhotoDownloader-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "AmazonPhotoDownloader-Portable-${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}

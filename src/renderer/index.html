@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+  <title>Amazon Photo Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Amazon Photo Downloader</h1>
+
+    <section>
+      <h2>1. Amazon account</h2>
+      <div class="row">
+        <label for="site">Amazon site</label>
+        <select id="site"></select>
+        <span id="account" class="grow" role="status">Checking sign-in…</span>
+        <button id="signIn">Sign in</button>
+        <button id="signOut" hidden>Sign out</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Save to</h2>
+      <div class="row">
+        <span id="destination" class="path grow">No folder chosen</span>
+        <button id="chooseFolder">Choose folder</button>
+        <button id="openFolder" hidden>Open</button>
+      </div>
+      <div class="row">
+        <label for="layout">Arrange files by</label>
+        <select id="layout">
+          <option value="date">Year and month taken</option>
+          <option value="folders">My Amazon Photos folders</option>
+          <option value="flat">Everything in one folder</option>
+        </select>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Download</h2>
+      <fieldset id="types">
+        <legend>Include</legend>
+        <label><input type="checkbox" value="photo" checked> Photos <span data-count="photo"></span></label>
+        <label><input type="checkbox" value="video" checked> Videos <span data-count="video"></span></label>
+        <label><input type="checkbox" value="other"> Other files <span data-count="other"></span></label>
+      </fieldset>
+      <div class="row">
+        <button id="scan">Scan library</button>
+        <button id="download" class="primary">Download</button>
+        <button id="cancel" hidden>Stop</button>
+      </div>
+      <progress id="progress" max="1" value="0" aria-label="Progress" hidden></progress>
+      <p id="status" role="status"></p>
+      <p id="detail" class="path"></p>
+      <p id="error" role="alert"></p>
+    </section>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

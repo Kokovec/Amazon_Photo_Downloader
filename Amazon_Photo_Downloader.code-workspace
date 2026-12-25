@@ -1,0 +1,6 @@
+{
+  "folders": [{ "name": "Amazon_Photo_Downloader", "path": "." }],
+  "settings": {
+    "files.exclude": { "node_modules": true, "dist": true }
+  }
+}
