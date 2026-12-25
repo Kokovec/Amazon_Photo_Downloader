@@ -2,6 +2,8 @@
 
 A Windows app that downloads your Amazon Photos library, as original files, to a folder, external drive or network drive.
 
+![The app window during a download, showing the account, destination and progress](docs/screenshot.png)
+
 - Downloads photos, videos and any other files in your library
 - Arranges them by date taken, by your Amazon folders, or all in one folder
 - Checks every file against the size and checksum Amazon lists for it
