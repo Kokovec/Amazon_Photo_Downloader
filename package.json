@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Windows app that downloads an Amazon Photos library to a local drive",
   "author": "Amazon Photo Downloader",
+  "license": "MIT",
   "private": true,
   "main": "src/main.js",
   "scripts": {
@@ -15,7 +16,8 @@
     "appId": "local.amazon-photo-downloader",
     "files": [
       "src/**/*",
-      "package.json"
+      "package.json",
+      "LICENSE"
     ],
     "win": {
       "target": [
